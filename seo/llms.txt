@@ -1,0 +1,25 @@
+# SMSclient
+
+> SMSclient est un logiciel français d'envoi de SMS pour les commerçants et les indépendants (fleuristes, boutiques, salons de coiffure, restaurants, instituts). L'IA rédige le SMS à partir d'une idée, le commerçant l'envoie à ses clients en deux minutes. Expéditeur affiché : « SMSclient ».
+
+## L'essentiel
+- Offre Gratuite : sans limite de durée, sans carte bancaire.
+- Offre IA : 19 € HT par mois, sans engagement (rédaction et reformulation par IA, idées de campagnes, traduction, aide à la segmentation).
+- SMS achetés par packs, prix HT dégressifs selon la quantité.
+- Collecte des numéros clients par QR code en caisse, avec recueil de l'accord du client.
+- Groupes de clients, modèles de SMS, envois programmés et automatiques (anniversaire, relance), statistiques.
+- Mention STOP ajoutée automatiquement, désinscriptions gérées, envois bloqués en dehors des horaires autorisés (8 h – 21 h 30).
+- Données hébergées en Europe. Import et export de la base clients à tout moment.
+- Paiement par carte bancaire ou prélèvement SEPA via Stripe.
+
+## Pages
+- [Accueil](https://smsclient.fr/): présentation, essai gratuit, tarifs, FAQ
+- [Blog](https://smsclient.fr/blog): guides et modèles de SMS pour commerçants
+- [Obtenir plus d'avis Google grâce au SMS](https://smsclient.fr/blog/avis-google-sms)
+- [Mentions légales](https://smsclient.fr/mentions-legales)
+- [Conditions générales de vente](https://smsclient.fr/cgv)
+- [Confidentialité](https://smsclient.fr/confidentialite)
+
+## Contact
+- Site : https://smsclient.fr
+- Créer un compte : https://app.smsclient.fr/auth/signup/

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="118" viewBox="0 0 128 118" fill="none">
+  <defs>
+    <linearGradient id="speed1" x1="25" y1="76" x2="45.5" y2="62.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCE9FC"/>
+      <stop offset="1" stop-color="#78ADF6"/>
+    </linearGradient>
+    <linearGradient id="speed2" x1="18.5" y1="89.5" x2="40" y2="74.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7F0FC"/>
+      <stop offset="1" stop-color="#86B3F6"/>
+    </linearGradient>
+    <linearGradient id="speed3" x1="36" y1="89" x2="54.5" y2="74" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9DCF9"/>
+      <stop offset="1" stop-color="#72A9F5"/>
+    </linearGradient>
+    <linearGradient id="localExtension" x1="68" y1="69" x2="89" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDD5F4" stop-opacity=".88"/>
+      <stop offset=".55" stop-color="#CFE0F6" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#E8F0FA" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bodyClip">
+      <path d="M64 59.7 118 20.6 85.5 80.8 73 67 62.5 76.5Z"/>
+    </clipPath>
+    <filter id="softExtension" x="55" y="39" width="45" height="43" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation=".8"/>
+    </filter>
+    <filter id="softCreaseFill" x="59" y="16" width="64" height="53" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="1.1"/>
+    </filter>
+    <linearGradient id="crease" x1="65" y1="58.3" x2="118" y2="20.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6688C4"/>
+      <stop offset=".2" stop-color="#6890D2"/>
+      <stop offset=".5" stop-color="#6496E1"/>
+      <stop offset=".72" stop-color="#5990E4"/>
+      <stop offset=".85" stop-color="#AAC7EF"/>
+      <stop offset="1" stop-color="#E0EBF7"/>
+    </linearGradient>
+    <linearGradient id="creaseFade" x1="64" y1="59.7" x2="70" y2="67.7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <mask id="creaseMask" maskUnits="userSpaceOnUse" x="58" y="14" width="66" height="73">
+      <rect x="58" y="14" width="66" height="73" fill="url(#creaseFade)"/>
+    </mask>
+  </defs>
+
+  <path d="M25 76 45.5 62.5" stroke="url(#speed1)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18.5 89.5 40 74.5" stroke="url(#speed2)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M36 89 54.5 74" stroke="url(#speed3)" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M44.7 50.5 Q80 32.5 118 20.6 L64 59.7Z" fill="#FFF"/>
+  <path d="M64 59.7 118 20.6 85.5 80.8 73 67 62.5 76.5Z" fill="#EEF4FC"/>
+  <path d="M68 69 C72 62 79 55 89 47" fill="none" stroke="url(#localExtension)" stroke-width="8.5"
+        stroke-linecap="round" clip-path="url(#bodyClip)" filter="url(#softExtension)"/>
+  <path d="M64 59.7 118 20.6 75 64Z" fill="url(#crease)" opacity=".4"
+        mask="url(#creaseMask)" filter="url(#softCreaseFill)"/>
+  <path d="M65 58.3 118 20.6" stroke="url(#crease)" stroke-width="3.2" stroke-linecap="round"/>
+
+  <path d="M44.7 50.5 Q80 32.5 118 20.6 L85.5 80.8 73 67 62.5 76.5 64 59.7Z"
+        stroke="#0A1D4B" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
