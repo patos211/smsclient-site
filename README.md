@@ -11,6 +11,16 @@ Site vitrine et blog de **SMSclient** (smsclient.fr) : logiciel d'envoi de SMS p
 | `seo/` | `robots.txt`, `sitemap.xml`, `llms.txt` à poser à la racine du domaine |
 | `blog/articles/` | 80 articles en Markdown, nommés par date de publication : 30 au lancement (datés 2026-12-21), 50 à partir du 1er janvier 2027 |
 
+## GitHub Pages
+
+Le site publié est assemblé par [`.github/workflows/pages.yml`](.github/workflows/pages.yml) à chaque push sur `main` :
+
+- contenu de `site/` (donc `/` sert `site/index.html`)
+- `seo/robots.txt`, `seo/sitemap.xml` et `seo/llms.txt` à la racine
+- un fichier `.nojekyll` pour que GitHub ne passe pas le site par Jekyll
+
+Dans le dépôt : **Settings → Pages → Build and deployment → Source : GitHub Actions**. L’URL du site projet est `https://patos211.github.io/smsclient-site/`.
+
 ## À savoir
 
 - La maquette ouvre le blog et les pages légales en volets (`#blog`, `#mentions`…). En production, **chaque page doit avoir sa propre adresse** avec son texte dans le HTML livré : `/`, `/blog`, `/blog/<slug>`, `/mentions-legales`, `/confidentialite`, `/cgv`.
